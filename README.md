@@ -11,7 +11,7 @@ Turborepo monorepo for the Tourniquet (turniket) training project under [OFD-org
 | [docs/CONTRIBUTING.md](./docs/CONTRIBUTING.md) | Setup habits, PR expectations |
 | [docs/POLL_FLOW.md](./docs/POLL_FLOW.md) | Decision-tree poll plan (implement next) |
 
-Cursor rules in [`.cursor/rules/`](./.cursor/rules/) apply the same conventions in the editor.
+Claude Code setup: [CLAUDE.md](./CLAUDE.md), scoped rules and reusable skills in [`.claude/`](./.claude/), and the [AI workflow / interview demo](./docs/AI_WORKFLOW.md). `.cursor/` is locally ignored; Cursor rules are not tracked in this repository.
 
 ## Apps
 
