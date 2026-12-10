@@ -18,6 +18,8 @@ coverage
 
 # editor / local agent
 .cursor/
+.claude/settings.local.json
+CLAUDE.local.md
 
 # logs / misc
 npm-debug.log*
